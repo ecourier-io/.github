@@ -40,7 +40,7 @@ Official SDKs are pinned below. Using another language? See our [API reference](
       -H "Content-Type: application/xml" \
       --data-binary @invoice.xml
 
-See the [getting started guide](https://docs.ecourier.io/getting-started) for a full walkthrough.
+See the [getting started guide](https://docs.ecourier.io/getting-started/introduction) for a full walkthrough.
 
 ## Support and security
 
