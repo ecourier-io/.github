@@ -35,9 +35,14 @@ Official SDKs are pinned below. Using another language? See our [API reference](
 
 ## Quick start
 
-    curl https://api.ecourier.io/v1/documents \
+    curl https://api.ecourier.io/v1/documents/xml \
       -H "Authorization: Bearer $ECOURIER_API_KEY" \
       -H "Content-Type: application/xml" \
+      -H "Ecourier-Channel: Peppol" \
+      -H "Ecourier-Sender-Scheme: GLN" \
+      -H "Ecourier-Sender-Id: <your-gln>" \
+      -H "Ecourier-Recipient-Scheme: GLN" \
+      -H "Ecourier-Recipient-Id: <recipient-gln>" \
       --data-binary @invoice.xml
 
 See the [getting started guide](https://docs.ecourier.io/documentation/getting-started/introduction) for a full walkthrough.
