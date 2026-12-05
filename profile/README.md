@@ -13,10 +13,10 @@
 </p>
 
 <p align="center">
-  <a href="https://ecourier.io">Website</a> ·
-  <a href="https://docs.ecourier.io">Docs</a> ·
-  <a href="https://docs.ecourier.io/api">API reference</a> ·
-  <a href="https://app.ecourier.io/register">Get a sandbox account</a>
+  <a href="https://ecourier.io?utm_source=github&utm_medium=readme&utm_campaign=org_profile&utm_content=website">Website</a> ·
+  <a href="https://docs.ecourier.io?utm_source=github&utm_medium=readme&utm_campaign=org_profile&utm_content=docs">Docs</a> ·
+  <a href="https://docs.ecourier.io/api-reference/v1?utm_source=github&utm_medium=readme&utm_campaign=org_profile&utm_content=api_reference">API reference</a> ·
+  <a href="https://app.ecourier.io/register?utm_source=github&utm_medium=readme&utm_campaign=org_profile&utm_content=sandbox_signup">Get a sandbox account</a>
 </p>
 
 ---
@@ -31,7 +31,7 @@ eCourier is a certified Peppol Access Point based in Denmark. We give software c
 
 ## SDKs
 
-Official SDKs are pinned below. Using another language? See our [API reference](https://docs.ecourier.io/api), which includes the OpenAPI spec. Tell us what you'd like to see next.
+Official SDKs are pinned below. Using another language? See our [API reference](https://docs.ecourier.io/api-reference/v1), which includes the OpenAPI spec. Tell us what you'd like to see next.
 
 ## Quick start
 
